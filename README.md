@@ -30,7 +30,7 @@ Continued after the capstone in [F1_intelligence_command](https://github.com/yus
 
 A deployed journaling app where AI reflection is opt-in per entry with explicit consent. 1,270 backend tests at 91.88% coverage, 217 frontend unit tests and 22 integration tests against real PostgreSQL.
 
-Portfolio Standard upgrade in review ([draft PR #13](https://github.com/yusenrong46-afk/JournalPulse/pull/13), not merged): all five levels (L1 to L5) pass on the branch. Measured 2026-11-18 with `make eval`: 1,436 backend tests passed at 92.07% branch-aware coverage.
+All five Portfolio Standard levels (L1 to L5) pass in CI on `main`. Measured 2026-11-18 with `make eval`: 1,436 backend tests passed at 92.07% branch-aware coverage.
 
 [Live app](https://journalpulse.vercel.app) · [Engineering guide](https://github.com/yusenrong46-afk/JournalPulse/blob/main/docs/ENGINEERING.md)
 
@@ -38,7 +38,7 @@ Portfolio Standard upgrade in review ([draft PR #13](https://github.com/yusenron
 
 ### Canadian Grocery Price Monitor (source private)
 
-Forecasts the next one to three months of grocery inflation for 12 food categories from official Statistics Canada prices, and shows how accurate those forecasts have been. Portfolio Standard upgrade in review (not merged): all five levels (L1 to L5) pass in CI on the branch. In a backtest on data through 2026-09, the 1-month forecast missed by 1.46 percentage points on average across 1,104 out-of-sample forecasts, 12% lower than a no-change forecast. No public demo yet.
+Forecasts the next one to three months of grocery inflation for 12 food categories from official Statistics Canada prices, and shows how accurate those forecasts have been. All five Portfolio Standard levels (L1 to L5) pass in CI on `main`. In a backtest on data through 2026-09, the 1-month forecast missed by 1.46 percentage points on average across 1,104 out-of-sample forecasts, 12% lower than a no-change forecast. No public demo yet.
 
 `Python` `statsmodels` `scikit-learn` `Streamlit`
 
