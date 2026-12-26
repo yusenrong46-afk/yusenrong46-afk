@@ -4,7 +4,7 @@
 
 I build LLM agents and RAG systems that show their work: every answer traces to a source, and every release is tested against a benchmark before it ships.
 
-Open to AI Engineer, AI Solutions Specialist and Data Scientist roles. Authorized to work in Canada and relocating to Toronto.
+Open to AI Engineer, AI Solutions Specialist and Data Scientist roles. Authorized to work in Canada. Open to on-site roles in Vancouver and across Canada.
 
 ## Featured work
 
@@ -12,7 +12,7 @@ Open to AI Engineer, AI Solutions Specialist and Data Scientist roles. Authorize
 
 An open-source agent that reads Gmail through a local MCP server and writes a cited daily briefing, with a cost preview and a hard budget before any model call. A two-minute demo runs the real pipeline on about 170 synthetic emails. Measured on invented emails (5 runs): 98.9% of clear-cut emails sorted into the right category.
 
-[Live demo report](https://yusenrong46-afk.github.io/newsletter-agent/) · [Demo briefing](https://yusenrong46-afk.github.io/newsletter-agent/briefing.html)
+[Live demo report](https://yusenrong46-afk.github.io/newsletter-agent/) · [Upgrade report](https://yusenrong46-afk.github.io/newsletter-agent/upgrade-report.html)
 
 `Python` `MCP` `OpenAI API` `pytest`
 
