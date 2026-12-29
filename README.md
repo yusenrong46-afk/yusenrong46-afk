@@ -20,7 +20,7 @@ On the [Burnaby benchmark](https://github.com/yusenrong46-afk/burnaby-verificati
 
 The React dashboard tracks 12 food categories using Statistics Canada data. I built the API with FastAPI and used dbt and DuckDB to compare forecasts with a no-change baseline.
 
-In the [September 2026 backtest](https://grocery-price-monitor-vqbtajh47a-nn.a.run.app/#/more-detail/model-quality), mean absolute error was 12% lower than the baseline across 1,104 next-month forecasts. The dashboard is public and the source is private.
+In the [November 2026 backtest](https://grocery-price-monitor-vqbtajh47a-nn.a.run.app/#/more-detail/model-quality), mean absolute error was 12.7% lower than the no-change baseline across 1,128 next-month forecasts. The dashboard is public and the source is private.
 
 ### [FireLens V3](https://github.com/yusenrong46-afk/Firelens_V3)
 
