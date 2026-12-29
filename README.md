@@ -1,67 +1,43 @@
-# Yusen Rong
+# Yusen (Thomas) Rong
 
-**AI Engineer | AI Solutions Specialist | Data Scientist** · UBC Master of Data Science
+I build tools for checking decisions against evidence, from the bylaw behind a zoning rule to the error in a grocery forecast.
 
-I build LLM agents and RAG systems that show their work: every answer traces to a source, and every release is tested against a benchmark before it ships.
+I’m a UBC Master of Data Science graduate interested in applied AI and solutions engineering roles in Canada. I work in English and Mandarin.
 
-Open to AI Engineer, AI Solutions Specialist and Data Scientist roles. Authorized to work in Canada. Open to on-site roles in Vancouver and across Canada.
+[Try the price dashboard](https://grocery-price-monitor-vqbtajh47a-nn.a.run.app/) · [Read a sample briefing](https://yusenrong46-afk.github.io/newsletter-agent/briefing.html) · [LinkedIn](https://www.linkedin.com/in/yusen-rong-6b434a234/) · [Email](mailto:yusenrong46@gmail.com)
 
-## Featured work
+## Selected work
 
-### [newsletter-agent](https://github.com/yusenrong46-afk/newsletter-agent)
+### [Zoning rule verification](https://github.com/yusenrong46-afk/burnaby-verification-dashboard)
 
-An open-source agent that reads Gmail through a local MCP server and writes a cited daily briefing, with a cost preview and a hard budget before any model call. A two-minute demo runs the real pipeline on about 170 synthetic emails. Measured on invented emails (5 runs): 98.9% of clear-cut emails sorted into the right category.
+I led rule verification for a four-person UBC capstone with Green Metrics Technology. I defined verification criteria with the client and built Python checks for rules extracted from bylaw PDFs.
 
-[Live demo report](https://yusenrong46-afk.github.io/newsletter-agent/) · [Upgrade report](https://yusenrong46-afk.github.io/newsletter-agent/upgrade-report.html)
+On the [Burnaby benchmark](https://github.com/yusenrong46-afk/burnaby-verification-dashboard/blob/5f1d08add3eef9c5074cb849b75cd9f6bb42b24d/outputs/m7_measure/m7_gemini31_final_20260616/burnaby_r1/benchmark_report.md#L18-L36), the team’s pipeline verified 87 of 144 candidates. The remaining 57 went to review, including [a rule that missed an end-unit setback exception](https://github.com/yusenrong46-afk/burnaby-verification-dashboard/blob/5f1d08add3eef9c5074cb849b75cd9f6bb42b24d/outputs/m7_runs/burnaby_r1/google_gemini_3_1_flash_lite/review_router.json#L6-L38).
 
-`Python` `MCP` `OpenAI API` `pytest`
+[Streamlit review console code](https://github.com/yusenrong46-afk/burnaby-verification-dashboard/tree/main/dashboard) · [Follow-on work](https://github.com/yusenrong46-afk/F1_intelligence_command)
 
-### [BC Zoning Verification Dashboard](https://github.com/yusenrong46-afk/burnaby-verification-dashboard) · UBC capstone with Green Metrics Technology
+### [Canadian Grocery Price Monitor](https://grocery-price-monitor-vqbtajh47a-nn.a.run.app/)
 
-A client-sponsored team project in UBC's Master of Data Science program, where I owned rule verification. Across Burnaby, Calgary and Vancouver, 126 of 350 candidate rules were auto-verified at 1.00 precision with zero false verifications, and 130 went to a human review queue. This scoped result does not establish full-bylaw accuracy or completeness.
+The React dashboard tracks 12 food categories using Statistics Canada data. I built the API with FastAPI and used dbt and DuckDB to compare forecasts with a no-change baseline.
 
-[Live dashboard](https://yusenrong46-afk-burnaby-verificat-dashboardstreamlit-app-rcvryj.streamlit.app/)
+In the [September 2026 backtest](https://grocery-price-monitor-vqbtajh47a-nn.a.run.app/#/more-detail/model-quality), mean absolute error was 12% lower than the baseline across 1,104 next-month forecasts. The dashboard is public and the source is private.
 
-Continued after the capstone in [F1_intelligence_command](https://github.com/yusenrong46-afk/F1_intelligence_command). Portfolio Standard upgrade in review ([draft PR #1](https://github.com/yusenrong46-afk/F1_intelligence_command/pull/1), not merged): levels L2 to L5 pass on the branch; L1 is blocked on an upstream source change, because the official bylaw PDFs changed after the benchmark was built. Measured 2026-11-18 with `make eval`: the same 126 verified rules at precision 1.00 with 0 false verified.
+### [FireLens V3](https://github.com/yusenrong46-afk/Firelens_V3)
 
-`Python` `Streamlit` `RAG`
+My LangGraph agent uses eight tools to explore B.C. wildfire records. Python calculates distances and checks values against retrieved records. The demo uses invented fires.
 
-### [JournalPulse](https://github.com/yusenrong46-afk/JournalPulse)
+I wrote 18 held-out scenarios with invented fires and ran each three times. In the [final runs](https://github.com/yusenrong46-afk/Firelens_V3/blob/e0e3fa86c16d16737ee662ad102e1b2f6761997b/evals/results.json#L1246-L1300), the routed agent and a cheaper model each passed 52 of 54 attempts. Both routed misses omitted the same fire near Williams Lake.
 
-A deployed journaling app where AI reflection is opt-in per entry with explicit consent. 1,270 backend tests at 91.88% coverage, 217 frontend unit tests and 22 integration tests against real PostgreSQL.
+### [Newsletter Agent](https://github.com/yusenrong46-afk/newsletter-agent)
 
-All five Portfolio Standard levels (L1 to L5) pass in CI on `main`. Measured 2026-11-18 with `make eval`: 1,436 backend tests passed at 92.07% branch-aware coverage.
+A local MCP server gives the agent read-only Gmail access. I combined keyword and vector search so readers can find a briefing item and open its source.
 
-[Live app](https://journalpulse.vercel.app) · [Engineering guide](https://github.com/yusenrong46-afk/JournalPulse/blob/main/docs/ENGINEERING.md)
-
-`Next.js` `FastAPI` `Supabase` `TypeScript`
-
-### Canadian Grocery Price Monitor (source private)
-
-Forecasts the next one to three months of grocery inflation for 12 food categories from official Statistics Canada prices, and shows how accurate those forecasts have been. All five Portfolio Standard levels (L1 to L5) pass in CI on `main`. In a backtest on data through 2026-09, the 1-month forecast missed by 1.46 percentage points on average across 1,104 out-of-sample forecasts, 12% lower than a no-change forecast. No public demo yet.
-
-`Python` `statsmodels` `scikit-learn` `Streamlit`
-
-### [Canada Investor Dashboard](https://github.com/yusenrong46-afk/Canada_Investor_Dashboard)
-
-Property valuation for Vancouver and Halifax: XGBoost and Random Forest models on a DuckDB warehouse of 21,483 observations, with conformal intervals whose coverage is measured and SHAP drivers.
-
-`Python` `XGBoost` `DuckDB` `SQL` `React`
-
-### FireLens (source private)
-
-A wildfire-information assistant for British Columbia where a LangGraph agent answers from official records through read-only tools, and code, not the model, states every official value. Source stays private while source-reuse permissions are pending, and there is no public showcase yet; walkthrough on request. All five Portfolio Standard levels (L1 to L5) pass in CI on `main`. Measured 2026-12-05 with `make eval`: 1,453 backend tests passed, and the answer guards refused all 35 unsafe paraphrases in the regression corpora.
-
-`Python` `FastAPI` `LangGraph` `Redis` `React`
+On [invented email tests](https://github.com/yusenrong46-afk/newsletter-agent/blob/22e44e6cb94375124a60e37c87dd893ba2949ba9/evals/results/gpt-6-luna-2026-11-20-5runs.json#L981-L1006), a separate model pass caught all 12 planted errors and kept all 22 correct bullets. [View the sample inbox report](https://yusenrong46-afk.github.io/newsletter-agent/).
 
 ## How I work
 
-Python, SQL, FastAPI, LangGraph, XGBoost, DuckDB and TypeScript. I build AI-assisted with Claude Code, Codex and Cursor, and I own the requirements, design decisions, tests and evaluation.
+I set requirements and make design decisions. I use Claude Code, Codex and Cursor to help write code, then review and test the changes.
 
-## Education
+**Other projects** · [Canada Investor Dashboard](https://github.com/yusenrong46-afk/Canada_Investor_Dashboard) · [JournalPulse](https://github.com/yusenrong46-afk/JournalPulse)
 
-Master of Data Science, UBC Okanagan · B.S. in Computational Neuroscience with a minor in Applied Analytics, University of Southern California
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/yusen-rong-6b434a234/) · yusenrong46@gmail.com
+**Education** · Master of Data Science, UBC Okanagan · BS in Computational Neuroscience, University of Southern California
